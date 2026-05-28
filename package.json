@@ -1,0 +1,26 @@
+{
+  "name": "server",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node src/app",
+    "dev": "nodemon src/app",
+    "sql": "docker exec -i some-postgres psql -U postgres -d api-sql-servicios<sql-templates.sql"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "1. instalar dependencias ```bash npm install ```",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.2",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.6.2",
+    "pg": "^8.21.0"
+  },
+  "type": "commonjs"
+}
